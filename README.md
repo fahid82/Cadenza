@@ -3,6 +3,10 @@
 
 **Members:** Fahid Ahmed (fahid82), Chris Barwicki (cbarwicki), Johnny Huang (Xcausmics), Bimukti Mozzumdar (b-mozz), Sahla Taher (sahlataher)
 
+| Song Select | Song Start | Gameplay |
+| :---: | :---: | :---: |
+| ![Song selection screen](docs/demo-images/song-select.png) | ![Song start screen with speed selection](docs/demo-images/song-start.png) | ![Gameplay screen with falling notes and live piano keyboard](docs/demo-images/gameplay.png) |
+
 ## Product Vision
 
 For people practicing piano, who want to master all their favorite songs, Cadenza is a gamified piano-practice app that turns any song’s sheet music into a chord-by-chord challenge, rewarding clean streaks with combo multipliers and points, so that nailing a song flawlessly feels like a real victory. Unlike the limitations of other music learning tools, such as Yousician’s licensed-library gameplay, Cadenza lets you upload sheet music for any song, auto-generates a chord-by-chord game from it, and scores you with combos, streaks, leaderboards, and point penalties for mistakes, so you can ace any of song of your choice and have fun while learning.
